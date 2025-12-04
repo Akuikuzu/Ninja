@@ -1,0 +1,172 @@
+@font-face {
+    font-family: Bebas;
+    src: url(/src/Fonts/BebasNeue-Regular.ttf);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+html {
+    font-size: 10px;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    position: relative;
+}
+
+.black {
+    width: 100vw;
+    height: 50vh;
+    background-color: #000000;
+    position: absolute;
+    bottom: 0;
+}
+.orange {
+    width: 100vw;
+    height: 50vh;
+    background-color: #BF6734;
+    position: absolute;
+    top: 0;
+}
+
+#ninja {
+    z-index: 0;
+    position: absolute;
+    right: 15rem;
+    height: 90%;
+    width: auto;
+    -webkit-user-drag: none;
+}
+
+
+    
+
+#title {
+        font-size: 20rem;
+        font-family: Bebas;
+        margin-bottom: 14rem;
+        z-index: 2;
+        position: absolute;
+        
+        line-height: 20rem;
+        left: 2rem;
+
+        .white {
+            color: #fff;
+        }
+}
+
+
+#numberBox {
+    position: absolute;
+    right: 3%;
+    bottom: 3%;
+    columns: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    #number {
+        font-size: 25rem;
+        color: #fff;
+        font-family: Bebas;
+        line-height: 20rem;
+    }
+
+    .arrowBox {
+        display: flex;
+        flex-direction: row;
+
+        #back, #forward {
+            border: 0.3rem #fff solid;
+            padding: 1rem;
+            transition: ease all 300ms;
+            
+
+            &:hover {
+                cursor: pointer;
+            }
+
+            &:active {
+                scale: 0.9;
+            }
+        }
+
+        img {
+            width: 5rem;
+            height: auto;
+        }
+
+    }
+
+    #first {
+        color: #BF6734;
+        background-color: transparent;
+    }
+    
+}
+
+    #textTitle {
+        font-size: 5.6rem;
+        font-family: Bebas;
+        color: #fff;
+        line-height: 6rem;
+        position: absolute;
+        bottom: 0;
+        width: 40vw;
+        left: 3rem;
+    }
+
+    #text {
+        font-size: 3rem;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: #fff;
+        position: absolute;
+        top: 0;
+        width: 40vw;
+        left: 3rem;
+    }
+
+@media only screen and (max-width: 768px) {
+    html {
+        font-size: 8px;
+    }
+
+    #ninja {
+        height: 45rem;
+        bottom: 31rem;
+        right: 0rem;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    html {
+        font-size: 6px;
+    }
+
+    #ninja {
+        bottom: 67rem;
+        right: 15rem;
+    }
+
+    #textTitle, #text {
+        width: 90vw;
+        left: 1rem;
+    }
+
+    .orange {
+        height: 60vh;
+    }
+
+    .black {
+        height: 40vh;
+    }
+}
